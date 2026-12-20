@@ -80,8 +80,7 @@
       "url": "https://m3u.ibert.me/txt/fmml_ipv6.txt",
       "playerType": 1,
       "ua": "okhttp/4.1.0",
-      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
+      "epg": "http://epg.51zmt.top:8000/e.xml"
     },
     {
       "name": "IPTV-org 中国频道",
@@ -89,8 +88,7 @@
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
       "playerType": 1,
       "ua": "okhttp/4.1.0",
-      "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
+      "epg": "http://epg.51zmt.top:8000/e.xml"
     }
   ],
   "parses": [
